@@ -1,12 +1,14 @@
-import Header from "../../components/layout/Header/Header"
-import "./Home.css"
+import Header from "../../components/layout/Header/Header";
+import Navbar from "../../components/layout/Navbar/Navbar";
+import "./Home.css";
 
 function Home() {
-    return (
-        <>
-        <Header></Header>
-        </>
-    )
+  return (
+    <>
+      <Header></Header>
+      <Navbar></Navbar>
+    </>
+  );
 }
 
-export default Home
+export default Home;

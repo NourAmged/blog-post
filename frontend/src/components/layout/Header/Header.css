@@ -1,9 +1,13 @@
 header {
+  color: white;
+  background-color: var(--header-color);
   display: flex;
   padding: 1rem;
   align-items: center;
   justify-content: space-between;
+  border-bottom: 1px solid white;
 }
+
 .container-log-sign {
   display: flex;
   justify-content: center;

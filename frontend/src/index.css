@@ -1,3 +1,8 @@
+#root {
+  font-family: Ubuntu, sans-serif, Inter, Avenir, Helvetica, Arial, sans-serif;
+  --header-color: #001c30;
+}
+
 * {
   margin: 0;
   padding: 0;
