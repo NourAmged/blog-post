@@ -1,10 +1,11 @@
+import Home from './pages/Home/Home'
 import './App.css'
 
 function App() {
 
   return (
     <>
-    <h1>Hello world</h1>
+    <Home></Home>
     </>
   )
 }

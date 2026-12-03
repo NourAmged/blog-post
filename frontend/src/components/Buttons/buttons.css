@@ -1,0 +1,6 @@
+.login-btn,
+.sign-up-btn {
+  cursor: pointer;
+  padding: 12px 10px 12px 10px;
+  font-size: 1.2em;
+}
