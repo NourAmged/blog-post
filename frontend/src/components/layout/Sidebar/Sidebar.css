@@ -1,0 +1,7 @@
+aside {
+    color: white;
+    background-color: var(--header-color);
+    display: flex;
+    justify-content: flex-end;
+    padding: 1rem;
+}
