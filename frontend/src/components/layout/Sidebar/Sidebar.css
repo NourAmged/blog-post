@@ -1,7 +1,13 @@
 aside {
-    color: white;
-    background-color: var(--header-color);
-    display: flex;
-    justify-content: flex-end;
-    padding: 1rem;
+  color: white;
+  background-color: var(--header-color);
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem;
+  font-size: 1.5em;
+}
+
+aside input {
+    margin-top: 8px;
+    padding: 5px 10px 5px 10px;
 }

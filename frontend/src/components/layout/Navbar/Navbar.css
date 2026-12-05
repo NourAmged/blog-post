@@ -4,7 +4,9 @@ nav {
   justify-content: space-evenly ;
   cursor: pointer;
   font-size: 1.2em;
-  padding: 0.5rem;
+  padding: 1rem;
   background-color: var(--header-color);
   color: white;
+  flex-grow: 2;
+  font-size: 1.5em;
 }

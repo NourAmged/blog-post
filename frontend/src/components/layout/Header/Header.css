@@ -8,6 +8,11 @@ header {
   border-bottom: 1px solid white;
 }
 
+header h1 a {
+  text-decoration: none;
+  color: white;
+}
+
 .container-log-sign {
   display: flex;
   justify-content: center;

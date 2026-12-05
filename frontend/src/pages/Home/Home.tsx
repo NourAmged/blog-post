@@ -1,12 +1,16 @@
 import Header from "../../components/layout/Header/Header";
 import Navbar from "../../components/layout/Navbar/Navbar";
+import Sidebar from "../../components/layout/Sidebar/Sidebar";
 import "./Home.css";
 
 function Home() {
   return (
     <>
       <Header></Header>
-      <Navbar></Navbar>
+      <div className="navbar-sidebar-container">
+        <Navbar></Navbar>
+        <Sidebar></Sidebar>
+      </div>
     </>
   );
 }

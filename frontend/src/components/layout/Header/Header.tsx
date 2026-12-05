@@ -1,5 +1,5 @@
-import Login from "../../Buttons/login";
-import SignUp from "../../Buttons/sign-up";
+import LoginBtn from "../../Buttons/loginBtn";
+import SignUpBtn from "../../Buttons/sign-upBtn";
 import "./Header.css";
 
 
@@ -8,10 +8,10 @@ function Header() {
   return (
     <>
       <header>
-        <h1>YouBlog</h1>
+        <h1><a href="/">YouBlog</a></h1>
         <div className="container-log-sign">
-          <Login></Login>
-          <SignUp></SignUp>
+          <LoginBtn></LoginBtn>
+          <SignUpBtn></SignUpBtn>
         </div>
       </header>
     </>

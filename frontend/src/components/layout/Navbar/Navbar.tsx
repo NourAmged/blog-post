@@ -1,4 +1,3 @@
-import Sidebar from "../Sidebar/Sidebar";
 import "./Navbar.css";
 
 function Navbar() {
@@ -7,7 +6,6 @@ function Navbar() {
       <nav>
         <p>All Articles</p>
         <p>Latest Articles</p>
-        <Sidebar></Sidebar>
       </nav>
     </>
   );
