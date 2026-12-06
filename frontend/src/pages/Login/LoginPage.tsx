@@ -5,7 +5,22 @@ function LoginPage() {
   return (
     <>
       <Header></Header>
-      <h1>Login page</h1>
+      <div className="login-container">
+        <form className="login-form" action="POST">
+          <div>
+            <label htmlFor="username">Username</label>
+            <br />
+            <input type="text" id="username" name="username" required />
+            <br />
+          </div>
+          <div>
+            <label htmlFor="password">Password</label>
+            <br />
+            <input type="text" id="password" name="password" required />
+          </div>
+          <button type="submit">Login</button>
+        </form>
+      </div>
     </>
   );
 }
