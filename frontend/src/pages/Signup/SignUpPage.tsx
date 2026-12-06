@@ -8,6 +8,7 @@ function SignUpPage() {
       <Header />
       <div className="signup-container">
         <form className="signup-form" action="POST">
+          <h2>Sign Up</h2>
           <div>
             <label htmlFor="username">Username</label>
             <br />

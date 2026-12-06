@@ -7,6 +7,7 @@ function LoginPage() {
       <Header></Header>
       <div className="login-container">
         <form className="login-form" action="POST">
+          <h2>Login</h2>
           <div>
             <label htmlFor="username">Username</label>
             <br />

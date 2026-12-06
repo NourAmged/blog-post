@@ -9,6 +9,10 @@
   justify-content: space-evenly;
 }
 
+h2 {
+  text-align: center;
+}
+
 .login-form div input {
   width: 100%;
   margin-top: 6px;
